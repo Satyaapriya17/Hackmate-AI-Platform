@@ -1,0 +1,6 @@
+{
+  "name": "HACKMATE",
+  "description": "HACKMATE — AI-Powered Smart Hackathon Assistant for team formation, idea generation, task orchestration, risk radar, and demo readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
